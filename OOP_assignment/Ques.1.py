@@ -1,3 +1,11 @@
+# Q1. Bank Account (Class and Object)
+# Create a BankAccount class with account_no, holder_name and
+# balance.
+# - Methods: deposit(), withdraw(), check_balance(), __str__().
+# - Block negative deposits and overdrafts.
+# - Add transfer(other_account, amount).
+# - Create 3 accounts, do some transactions and transfers, and print all
+#balances.
 # class BankAccount:
 
 #     # Constructor: runs automatically when an object is created
